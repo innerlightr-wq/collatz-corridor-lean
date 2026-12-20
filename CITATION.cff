@@ -1,7 +1,8 @@
 cff-version: 1.2.0
 message: >-
   If you use this software, please cite the paper it accompanies, using the
-  preferred-citation entry below. This repository has no DOI of its own.
+  preferred-citation entry below. The paper DOI belongs to the paper, not to
+  this software; this repository has no DOI of its own.
 type: software
 title: collatz-corridor-lean
 abstract: >-
@@ -28,6 +29,12 @@ preferred-citation:
       given-names: Elias
       orcid: "https://orcid.org/0009-0007-0190-9143"
   year: 2026
+  month: 12
   publisher:
     name: Zenodo
   doi: 10.5281/zenodo.25460548
+  url: "https://hexagonmath.org/2612.05015v1"
+  notes: >-
+    Published 20 December 2026 on Hexagon Math as 2612.05015v1 and archived on
+    Zenodo under the DOI above; the two carry the same text, with identical
+    statement and equation numbering.

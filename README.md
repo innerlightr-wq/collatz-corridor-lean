@@ -1,22 +1,32 @@
 # collatz-corridor-lean
 
 [![build](https://github.com/innerlightr-wq/collatz-corridor-lean/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/innerlightr-wq/collatz-corridor-lean/actions/workflows/build.yml)
+[![Hexagon Math](https://img.shields.io/badge/Hexagon%20Math-2612.05015v1-1f6feb)](https://hexagonmath.org/2612.05015v1)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25460548-blue)](https://doi.org/10.5281/zenodo.25460548)
 
 A **partial Lean 4 formalization** of the algebraic and modular layer of
 
-> Elias De Jesús, *Least Realizers and First Exits in Collatz Multiplier Corridors*, Zenodo,
-> 2026. Paper DOI: [10.5281/zenodo.25460548](https://doi.org/10.5281/zenodo.25460548).
-> ORCID: [0009-0007-0190-9143](https://orcid.org/0009-0007-0190-9143).
+> Elias De Jesús, *Least Realizers and First Exits in Collatz Multiplier Corridors*,
+> 20 December 2026.
+> **[Hexagon Math 2612.05015v1](https://hexagonmath.org/2612.05015v1)** ·
+> **[doi:10.5281/zenodo.25460548](https://doi.org/10.5281/zenodo.25460548)** ·
+> ORCID [0009-0007-0190-9143](https://orcid.org/0009-0007-0190-9143).
 
-The DOI above is the **paper DOI**. This repository has no DOI of its own and none is claimed.
+The paper is published in two places with the same content: the versioned Hexagon Math record
+and the Zenodo archive, whose DOI is the **paper DOI**. Their statement and equation numbering
+agree, so the mapping in [`THEOREMS.md`](THEOREMS.md) applies to either. This repository has no
+DOI of its own and none is claimed.
 
 ```bibtex
 @misc{dejesus2026corridors,
-  author = {De Jes\'us, Elias},
-  title  = {Least Realizers and First Exits in Collatz Multiplier Corridors},
-  year   = {2026},
+  author    = {De Jes\'us, Elias},
+  title     = {Least Realizers and First Exits in Collatz Multiplier Corridors},
+  year      = {2026},
+  month     = dec,
   publisher = {Zenodo},
-  doi    = {10.5281/zenodo.25460548}
+  doi       = {10.5281/zenodo.25460548},
+  note      = {Hexagon Math 2612.05015v1,
+               \url{https://hexagonmath.org/2612.05015v1}}
 }
 ```
 

@@ -1,9 +1,14 @@
 # Theorem-to-paper table
 
 Paper: Elias De Jesús, *Least Realizers and First Exits in Collatz Multiplier Corridors*,
-Zenodo, 2026, [10.5281/zenodo.25460548](https://doi.org/10.5281/zenodo.25460548) — **the
-published 10-page version**. All statement and equation numbers below are those of that
-deposit.
+20 December 2026, published as
+[Hexagon Math 2612.05015v1](https://hexagonmath.org/2612.05015v1) and archived at
+[10.5281/zenodo.25460548](https://doi.org/10.5281/zenodo.25460548) — **the 10-page version**.
+
+**Both records carry the same text.** Their text layers were compared directly and differ only
+by Hexagon's own `hexagon:2612.05015v1` stamp line; the sequence of numbered statements
+(Definition 1 … Remark 18) and the sequence of displayed equations (1)–(9) are identical. Every
+number quoted below therefore refers to either record without ambiguity.
 
 Equations referred to: **(3)** the inclusive swap threshold `K_u = (3/2) C⁰_u`; **(4)** the
 inverse parity map; **(5)** the complete residue set; **(6)** the linear floor of Theorem 15;
