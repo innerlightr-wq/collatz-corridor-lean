@@ -1,3 +1,12 @@
+LICENCE STATUS: NOT YET GRANTED — PROPOSAL PENDING THE AUTHOR'S DECISION
+
+No licence is granted by this file at present. All rights are reserved by the author until he
+confirms a choice. The Apache License 2.0 text reproduced below is a PROPOSAL only; it matches
+the licence of the upstream dependency innerlightr-wq/eoc-divergence, which this project
+depends on at commit e56950f73121054f12f6e0af9984f63b87372473.
+
+----------------------------------------------------------------------
+
                                  Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
@@ -24,6 +33,3 @@ This project depends on, and reuses declarations from,
   which is distributed under the Apache License 2.0 by the same author.
 
 Attribution is preserved in the file headers and in DEPENDENCIES.md.
-
-NOTE: the license above is a PROPOSAL pending the author's decision. It matches the
-license already used by eoc-divergence, which this project depends on.

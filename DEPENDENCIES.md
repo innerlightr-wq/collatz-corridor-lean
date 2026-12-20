@@ -6,7 +6,12 @@ Pinned exactly; `lake-manifest.json` in this repository is the authoritative rec
 |---|---|---|
 | Lean toolchain | `leanprover/lean4:v4.34.0` | `lean-toolchain` |
 | mathlib4 | `v4.34.0` (rev `5ed296525643`) | leanprover-community |
-| **divergence** | **`e56950f73121054f12f6e0af9984f63b87372473`** | `innerlightr-wq/eoc-divergence`, Apache-2.0 |
+| **divergence** | **`e56950f73121054f12f6e0af9984f63b87372473`** | `innerlightr-wq/eoc-divergence`, public, Apache-2.0 |
+
+Both dependencies were confirmed reachable without authentication: the `eoc-divergence`
+repository and the pinned commit resolve anonymously, as does the mathlib4 `v4.34.0` tag. The
+`LICENSE` file at the pinned commit is the Apache License 2.0; note that GitHub's automatic
+licence detection reports none for that repository, so read the file rather than the sidebar.
 
 `eoc-divergence` is pinned at the commit named in the project brief and builds cleanly against
 the same mathlib revision it already uses, so no incompatible Mathlib revisions are combined.

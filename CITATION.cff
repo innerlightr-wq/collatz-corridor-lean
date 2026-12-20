@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite the paper it accompanies, using the
+  preferred-citation entry below. This repository has no DOI of its own.
+type: software
+title: collatz-corridor-lean
+abstract: >-
+  A partial Lean 4 formalization of the algebraic and modular layer of "Least
+  Realizers and First Exits in Collatz Multiplier Corridors". Theorem 15 of the
+  paper is present only as an explicitly conditional reduction.
+authors:
+  - family-names: "De Jesús"
+    given-names: Elias
+    orcid: "https://orcid.org/0009-0007-0190-9143"
+repository-code: "https://github.com/innerlightr-wq/collatz-corridor-lean"
+keywords:
+  - Collatz conjecture
+  - 3x+1 problem
+  - least realizer
+  - multiplier corridor
+  - Lean 4
+  - formalization
+preferred-citation:
+  type: article
+  title: Least Realizers and First Exits in Collatz Multiplier Corridors
+  authors:
+    - family-names: "De Jesús"
+      given-names: Elias
+      orcid: "https://orcid.org/0009-0007-0190-9143"
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.25460548
