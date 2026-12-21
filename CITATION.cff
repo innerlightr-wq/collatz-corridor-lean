@@ -14,6 +14,7 @@ authors:
     given-names: Elias
     orcid: "https://orcid.org/0009-0007-0190-9143"
 repository-code: "https://github.com/innerlightr-wq/collatz-corridor-lean"
+license: Apache-2.0
 keywords:
   - Collatz conjecture
   - 3x+1 problem

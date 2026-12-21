@@ -3,6 +3,7 @@
 [![build](https://github.com/innerlightr-wq/collatz-corridor-lean/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/innerlightr-wq/collatz-corridor-lean/actions/workflows/build.yml)
 [![Hexagon Math](https://img.shields.io/badge/Hexagon%20Math-2612.05015v1-1f6feb)](https://hexagonmath.org/2612.05015v1)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25460548-blue)](https://doi.org/10.5281/zenodo.25460548)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
 A **partial Lean 4 formalization** of the algebraic and modular layer of
 
@@ -96,6 +97,17 @@ ratio of the state to the seed.
 
 ## Licence
 
-**Not yet granted.** See [`LICENSE`](LICENSE): an Apache-2.0 text is included as a *proposal*
-pending the author's decision, matching the licence of the upstream dependency. Until the author
-confirms, no licence is granted by this repository.
+Licensed under the **Apache License 2.0**. See [`LICENSE`](LICENSE) for the full text and
+[`NOTICE`](NOTICE) for the copyright and third-party attribution.
+
+    Copyright 2026 Elias De Jesús
+
+This matches the licence of the upstream dependency
+[`innerlightr-wq/eoc-divergence`](https://github.com/innerlightr-wq/eoc-divergence), pinned at
+commit `e56950f73121054f12f6e0af9984f63b87372473`. The licensing of third-party material —
+`eoc-divergence` and `mathlib4`, both Apache-2.0 — is unchanged; see [`DEPENDENCIES.md`](DEPENDENCIES.md).
+
+The licence covers the original software and Lean formalization in this repository. It does **not**
+apply to the accompanying paper, whose terms are set by its own publication record
+([Hexagon Math 2612.05015v1](https://hexagonmath.org/2612.05015v1),
+[doi:10.5281/zenodo.25460548](https://doi.org/10.5281/zenodo.25460548)).
