@@ -10,8 +10,9 @@ Pinned exactly; `lake-manifest.json` in this repository is the authoritative rec
 
 Both dependencies were confirmed reachable without authentication: the `eoc-divergence`
 repository and the pinned commit resolve anonymously, as does the mathlib4 `v4.34.0` tag. The
-`LICENSE` file at the pinned commit is the Apache License 2.0; note that GitHub's automatic
-licence detection reports none for that repository, so read the file rather than the sidebar.
+`LICENSE` file at the pinned commit is the complete, unmodified Apache License 2.0 text, and
+GitHub's automatic licence detection reports Apache-2.0 for that repository. (An earlier revision
+of this file stated that detection reported none; that was incorrect and has been corrected.)
 
 `eoc-divergence` is pinned at the commit named in the project brief and builds cleanly against
 the same mathlib revision it already uses, so no incompatible Mathlib revisions are combined.
